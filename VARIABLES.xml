@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CoDeSysVariables>
+  <!--
+  После создания проекта CODESYS создайте объект PLC_PRG:
+  Add Object -> POU -> PLC_PRG -> PROGRAM -> IEC 61131-3 -> ST.
+
+  Весь исполняемый код находится в PLC_PRG.st.
+  Переменные уже объявлены внутри POU. Для задания визуализации свяжите
+  элементы управления со следующими переменными:
+
+  Логика:
+    A1, B1, C1, logic_and, logic_or, logic_xor, logic_not
+
+  Арифметика:
+    NumA1, NumB1, AddOut, MulOut, SubOut, DivOut, ModOut
+
+  Варианты выражения:
+    expr_v1, expr_v2
+
+  Уравнение:
+    R1, R2, R3, R4, R5, in1
+  -->
+</CoDeSysVariables>
